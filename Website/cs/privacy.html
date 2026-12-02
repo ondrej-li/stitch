@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zásady ochrany soukromí — Stitch (stitsch)</title>
+<meta name="description" content="Stitch (stitsch) nesbírá žádná data. Žádný přístup k síti, žádná analytika, žádný účet, žádná cloudová synchronizace. Vaše obrázky zůstávají v zařízení.">
+<meta name="theme-color" content="#0c0a0f">
+<link rel="canonical" href="https://stitsch.ondralinek.cz/cs/privacy.html">
+<link rel="alternate" hreflang="en" href="https://stitsch.ondralinek.cz/privacy.html">
+<link rel="alternate" hreflang="cs" href="https://stitsch.ondralinek.cz/cs/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://stitsch.ondralinek.cz/privacy.html">
+<link rel="icon" href="/assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/assets/style.css?v=1">
+<meta property="og:title" content="Zásady ochrany soukromí — Stitch (stitsch)">
+<meta property="og:description" content="Stitch nesbírá žádná data. Žádný přístup k síti, žádná analytika, žádný účet.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stitsch.ondralinek.cz/cs/privacy.html">
+<meta property="og:image" content="https://stitsch.ondralinek.cz/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="doc">
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/cs/">
+      <img src="/assets/icon.png" alt="" width="34" height="34">
+      <span>Stitch</span>
+    </a>
+    <nav aria-label="Hlavní navigace">
+      <a href="/cs/#features">Funkce</a>
+      <a href="/cs/#get">Získat Stitch</a>
+      <a href="/cs/support.html" class="keep-mobile">Nápověda</a>
+      <a href="https://github.com/ondrej-li/stitch" rel="me">GitHub</a>
+      <a class="lang" href="/privacy.html" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap narrow">
+    <h1>Zásady ochrany soukromí</h1>
+    <p class="updated">Platné od 2. prosince 2026 · Platí pro aplikaci Stitch (v App Storu publikovanou jako stitsch) a web stitsch.ondralinek.cz</p>
+
+    <p>Stitch je anotační aplikace pro macOS, iOS a iPadOS. Je navržená tak, aby upravovala jeden obrázek kompletně ve vašem zařízení — bez účtu a bez jakéhokoli odesílání dat po síti.</p>
+
+    <h2>Co aplikace sbírá</h2>
+    <p><strong>Nic.</strong> Stitch nesbírá, neodesílá, neprodává ani nesdílí žádné osobní údaje ani obsah vašich obrázků.</p>
+    <ul>
+      <li>Žádná analytika, telemetrie, reklamy ani SDK pro hlášení pádů.</li>
+      <li>Žádná síťová připojení — aplikace si ani nežádá oprávnění pro přístup k síti.</li>
+      <li>Žádný účet, přihlašování, e-mail ani identifikátor zařízení.</li>
+      <li>Žádná oprávnění k nahrávání obrazovky, kameře, mikrofonu, kontaktům, kalendáři ani poloze.</li>
+    </ul>
+
+    <h2>Oprávnění a lokální data</h2>
+    <ul>
+      <li><strong>App Sandbox:</strong> Stitch běží v Apple App Sandboxu pouze s oprávněním <code>files.user-selected.read-write</code>, aby mohl otevřít a uložit soubory, které sami vyberete v systémovém dialogu nebo přetáhnete do okna.</li>
+      <li><strong>Schránka:</strong> Při spuštění nebo vložení aplikace načte obrázek ze systémové schránky a při kopírování do ní zapíše výsledné PNG. Po zavření okna se nic neukládá.</li>
+      <li><strong>Spuštění při přihlášení (macOS):</strong> Pokud zapnete volitelné tlačítko v liště, macOS zaregistruje aplikaci přes <code>SMAppService.mainApp</code>. Kdykoli ho můžete vypnout v aplikaci nebo v Nastavení systému → Obecné → Položky přihlášení.</li>
+    </ul>
+
+    <h2>Tento web (stitsch.ondralinek.cz)</h2>
+    <ul>
+      <li><strong>Bez cookies a bez trackerů:</strong> Web je čisté statické HTML a CSS. Nenastavuje žádné cookies, nespouští žádnou analytiku a nenačítá žádné skripty ani fonty třetích stran.</li>
+      <li><strong>Logy serveru:</strong> Standardní přístupové a chybové logy nginxu (IP adresa, čas, požadovaná cesta a User-Agent) se na VPS uchovávají dočasně pouze pro provoz serveru a obranu proti automatizovanému zneužití.</li>
+    </ul>
+
+    <h2>Děti</h2>
+    <p>Stitch nesbírá data od nikoho, včetně dětí.</p>
+
+    <h2>Změny</h2>
+    <p>Pokud se tyto zásady změní, nová verze bude zveřejněna na této adrese s novým datem účinnosti.</p>
+
+    <h2>Provozovatel a kontakt</h2>
+    <p>Vydává Ondřej Linek. Dotazy k těmto zásadám nebo k aplikaci: otevřete issue na <a href="https://github.com/ondrej-li/stitch/issues">github.com/ondrej-li/stitch/issues</a> nebo napište na <a href="mailto:ondrej.linek@gmail.com">ondrej.linek@gmail.com</a>.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Ondřej Linek · licence MIT · <a href="https://ondralinek.cz/cs/">ondralinek.cz</a></span>
+    <span><a href="/cs/privacy.html">Soukromí</a> · <a href="/cs/support.html">Nápověda a podpora</a> · <a href="https://github.com/ondrej-li/stitch">GitHub</a> · <a href="mailto:ondrej.linek@gmail.com">E-mail</a></span>
+  </div>
+</footer>
+</body>
+</html>
