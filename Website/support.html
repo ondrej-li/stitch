@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help &amp; Support — Stitch (stitsch)</title>
+<meta name="description" content="How to use Stitch (stitsch) on macOS, iOS and iPadOS: tools, arrows, pinnable flyouts, keyboard shortcuts, transparency modes and troubleshooting.">
+<meta name="theme-color" content="#0c0a0f">
+<link rel="canonical" href="https://stitsch.ondralinek.cz/support.html">
+<link rel="alternate" hreflang="en" href="https://stitsch.ondralinek.cz/support.html">
+<link rel="alternate" hreflang="cs" href="https://stitsch.ondralinek.cz/cs/support.html">
+<link rel="alternate" hreflang="x-default" href="https://stitsch.ondralinek.cz/support.html">
+<link rel="icon" href="/assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/assets/style.css?v=1">
+<meta property="og:title" content="Help &amp; Support — Stitch (stitsch)">
+<meta property="og:description" content="Guide, keyboard shortcuts and troubleshooting for Stitch on Mac, iPhone and iPad.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stitsch.ondralinek.cz/support.html">
+<meta property="og:image" content="https://stitsch.ondralinek.cz/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="doc">
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="/assets/icon.png" alt="" width="34" height="34">
+      <span>Stitch</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/#get">Get Stitch</a>
+      <a href="/support.html" class="on keep-mobile">Help</a>
+      <a href="https://github.com/ondrej-li/stitch" rel="me">GitHub</a>
+      <a class="lang" href="/cs/support.html" hreflang="cs" lang="cs">Čeština</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap narrow">
+    <h1>Help &amp; Support</h1>
+    <p class="updated">Stitch (stitsch) 1.0 · macOS 26, iOS 26 and iPadOS 26</p>
+
+    <p>Stitch is intentionally small — paste one image, mark it up, copy or save it as a PNG. Everything you need to know fits on this page.</p>
+
+    <h2>Getting started</h2>
+    <ol>
+      <li>Copy any screenshot or image to your clipboard (for example <kbd>⌃⇧⌘4</kbd> on macOS).</li>
+      <li>Open Stitch. If an image is on the clipboard, it loads automatically; otherwise use <strong>Paste</strong> (<kbd>⌘V</kbd>) or <strong>Open…</strong> (<kbd>⌘O</kbd>).</li>
+      <li>Pick a tool from the floating glass palette (macOS) or bottom bar (iOS/iPadOS) and draw directly on the image.</li>
+      <li>Press <kbd>⌘C</kbd> to copy the annotated PNG back to the clipboard, or <kbd>⌘S</kbd> to save it to disk.</li>
+    </ol>
+
+    <h2>Tools &amp; tips</h2>
+    <h3>Drawing arrows</h3>
+    <p>Arrows scale their tapered shaft and barbed head automatically to your drag — there is no settings dialog to tweak. You can draw an arrow two ways:</p>
+    <ul>
+      <li><strong>Drag head-first:</strong> press on the exact spot you want to point at and pull the tail back.</li>
+      <li><strong>Click, then click:</strong> click once to anchor the tail, move the pointer to aim, and click again to place the head. Press <kbd>Esc</kbd> to cancel.</li>
+    </ul>
+    <p>Hold <kbd>Shift</kbd> while dragging to snap arrows and lines to 45° increments, or to keep rectangles and ovals square.</p>
+
+    <h3>Tool options &amp; pinnable flyouts</h3>
+    <p>Tools with extra options (Text, Shapes, Marker, Stamps and Crop) show a corner chevron. Open the flyout and click the <strong>pin</strong> icon in its header to dock the options beside the tool strip so they stay open while you draw.</p>
+    <p>Line thickness lives in its own well below the colour wells and applies to every line-based tool.</p>
+
+    <h3>Crop, rotate, straighten &amp; transparency</h3>
+    <p>Opening <strong>Crop</strong> stages rotation (90° left/right), horizontal/vertical flip, free straighten and aspect presets non-destructively. Choose <strong>Apply</strong> to bake the result as a single undoable step, or <strong>Cancel</strong> to restore the untouched image.</p>
+    <p>Under the crop menu you can also choose how transparency is exported on Copy and Save: keep the alpha channel, or flatten onto white or black.</p>
+
+    <h2>Keyboard shortcuts (macOS)</h2>
+    <div class="table">
+      <table>
+        <thead>
+          <tr><th>Action</th><th>Shortcut</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Paste image from clipboard</td><td><kbd>⌘V</kbd></td></tr>
+          <tr><td>Copy annotated PNG</td><td><kbd>⌘C</kbd></td></tr>
+          <tr><td>Open image file</td><td><kbd>⌘O</kbd></td></tr>
+          <tr><td>Save as PNG</td><td><kbd>⌘S</kbd></td></tr>
+          <tr><td>Undo / Redo</td><td><kbd>⌘Z</kbd> / <kbd>⇧⌘Z</kbd></td></tr>
+          <tr><td>Zoom in / Zoom out</td><td><kbd>⌘+</kbd> / <kbd>⌘-</kbd></td></tr>
+          <tr><td>Actual size / Zoom to fit</td><td><kbd>⌘0</kbd> / <kbd>⌘9</kbd></td></tr>
+          <tr><td>Constrain square or 45° angle</td><td>Hold <kbd>Shift</kbd></td></tr>
+          <tr><td>Cancel in-flight click-to-click arrow</td><td><kbd>Esc</kbd></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Troubleshooting</h2>
+    <h3>Launch at login does not activate (macOS)</h3>
+    <ul>
+      <li>Make sure Stitch is installed in <code>/Applications</code> before enabling the power button in the toolbar.</li>
+      <li>macOS asks you to approve new login items; check <strong>System Settings → General → Login Items</strong> if the button shows approval pending.</li>
+    </ul>
+
+    <h3>Can I move or edit an annotation after drawing it?</h3>
+    <p>By design, Stitch uses a Skitch-style raster workflow: strokes bake into the image so the active tool stays ready for your next stroke. Use <kbd>⌘Z</kbd> / <kbd>⇧⌘Z</kbd> to undo or redo any step — history stores compact dirty-rect patches so undo stays fast even on 5K screenshots.</p>
+
+    <h3>Why is it called “stitsch” on the App Store?</h3>
+    <p>“Stitch” was already taken in App Store Connect, so the App Store listing uses <strong>stitsch</strong> while the app itself and its open-source repository use <strong>Stitch</strong>.</p>
+
+    <h2>Privacy</h2>
+    <p>Stitch makes zero network connections and collects no data. Read the <a href="/privacy.html">privacy policy</a> for details.</p>
+
+    <h2>Still stuck?</h2>
+    <p>Open an issue at <a href="https://github.com/ondrej-li/stitch/issues">github.com/ondrej-li/stitch/issues</a> or write to <a href="mailto:ondrej.linek@gmail.com">ondrej.linek@gmail.com</a>. Please include your macOS or iOS version and what you were trying to do.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Ondřej Linek · MIT license · <a href="https://ondralinek.cz/">ondralinek.cz</a></span>
+    <span><a href="/privacy.html">Privacy</a> · <a href="/support.html">Help &amp; Support</a> · <a href="https://github.com/ondrej-li/stitch">GitHub</a> · <a href="mailto:ondrej.linek@gmail.com">Email</a></span>
+  </div>
+</footer>
+</body>
+</html>
